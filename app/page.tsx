@@ -3,6 +3,7 @@ import StaffDashboard from "@/components/Staff/StaffDashboard";
 import { UserProvider } from "@/context/userContext";
 import { auth0 } from "@/lib/auth0";
 
+// hi this is a change
 export default async function Home() {
   const session = await auth0.getSession();
   
